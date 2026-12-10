@@ -1,0 +1,13 @@
+.DS_Store
+build/
+.vs/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.suo
+*.user
+x64/
+Debug/
+Release/
